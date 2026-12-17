@@ -1,0 +1,6 @@
+Project Title: MedTrack 300 — Hospital Admission & 300-Bed Facility Management System
+Student: Mark Weeden
+GitHub Username: markweeden28-lang
+Location: Parrish, FL, USA
+GitHub Repository: https://github.com/markweeden28-lang/project
+Video Demo URL: https://youtu.be/LZuFefmgaSA
